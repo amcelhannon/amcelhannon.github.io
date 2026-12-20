@@ -66,13 +66,81 @@
             </div>
         </section>
         <section>
+            
             <h2 id="projects">Projects</h2>
+                          <div class="columns">
+                <div class="left">
+                    <img src="images/MosaicGeneratorComparison.png" alt="Example of MosaicGenerator usage">
+                </div>
+                <div class="right">
+                    <div class="project-name">MosaicGenerator Personal Project</div>
+                    <div class="paragraph">
+                        <h3>Overview</h3>
+                        <p>
+                            To build off of my ASCII art personal project, I started another side project that can apply art filters to 
+                            images and video. 
+                        </p>
+                    </div>
+                    <div class="paragraph">
+                        <h3>Project Design</h3>
+                         <p>
+                            It takes a user input (input/video) and converts it into a faithful artistic representation (think a tile mosaic or a paint-by-numbers sheet).
+                            It currently supports four different recreation modes: tiles, triangles, rectangles, and irregular shapes. It supports user defined
+                            piece counts and color palette limiting/sampling.
+                        </p>
+                        <p>
+                            There's currently two faces to the project- an interactive Command Line Interface and an API. The interface is essentially a text-wrapper,
+                            but it's a lot more intuitive for personal use. It balances complexity with usability by having preferred defaults
+                            as well as custom input. Duplicate artworks can be achieved by using the same parameters, as at least some modes should be deterministic.. 
+                        </p>
+                        <p>
+                            For now, the project can be found  <a target="_blank" rel="noopener noreferrer"
+                                href="https://github.com/amcelhannon/MosaicGenerator">here</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+                <div class="columns">
+                <div class="left">
+                    <img src="images/GlitchLabComparison.png" alt="Example of Glitchlab usage">
+                </div>
+                <div class="right">
+                    <div class="project-name">Glitchlab Personal Project</div>
+                    <div class="paragraph">
+                        <h3>Overview</h3>
+                        <p>
+                            To build off of my ASCII art personal project, I started another side project that can apply glitch effects to 
+                            images and video. 
+                        </p>
+                    </div>
+                    <div class="paragraph">
+                        <h3>Project Design</h3>
+                         <p>
+                            It currently works by implementing a sort of Recipe pattern. Effects are taken as individual steps and sequentially
+                            strung together by the user, which are carried out by the code like the steps in a recipe. This does mean that effect order matters, as each effect is
+                            applied the result of the last one. But in this way, different effect combinations can be applied under the same architecture,
+                            and the end result can be heavily but easily controlled by the user.
+                        </p>
+                        <p>
+                            There's currently two faces to the project- an interactive Command Line Interface and an API. The interface is essentially a text-wrapper,
+                            but it's a lot more intuitive for personal use. It balances complexity with usability by having preferred defaults
+                            as well as randomized but bounded ranges. This way, glitches are largely unrepeatable, ensuring end results aren't copies
+                            of each other, but also that the end result is going to be "reasonable." And while defaults are used for simplicity, the user is able
+                            to control almost every variable upon request.
+                        </p>
+                        <p>
+                            For now, the project can be found  <a target="_blank" rel="noopener noreferrer"
+                                href="https://github.com/amcelhannon/Glitchlab">here</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
               <div class="columns">
                 <div class="left">
                     <img src="images/Example.png" alt="ASCII art of a dog">
                 </div>
                 <div class="right">
-                    <div class="project-name">ASCII art Personal Projectl</div>
+                    <div class="project-name">ASCII art Personal Project</div>
                     <div class="paragraph">
                         <h3>Overview</h3>
                         <p>
